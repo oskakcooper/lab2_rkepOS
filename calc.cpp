@@ -11,7 +11,7 @@ int main() {
   cin >> b;
   switch(op) {
     case 1:
-      // code
+      result = a + b;
       break;
     case 2:
       // code
