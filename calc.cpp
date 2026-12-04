@@ -17,7 +17,7 @@ int main() {
       // code
       break;
     case 3:
-      // code
+      result = a * b;
       break;
     case 4:
       // code
