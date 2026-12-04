@@ -20,7 +20,7 @@ int main() {
       result = a * b;
       break;
     case 4:
-      // code
+      result = (double) a / b;
       break;
   }
   cout << "Результат = " << result;
